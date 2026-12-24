@@ -2435,7 +2435,7 @@ void draw_simplified_lap_count(s32 playerId) {
 
 void func_8004E800(s32 playerId) {
     FrameInterpolation_RecordOpenChild("Player place HUD", playerId);
-    if (playerHUD[playerId].hideRankingsBool != 0) {
+    if (playerHUD[playerId].bHideRank != 0) {
         if (playerHUD[playerId].lapCount != 3 && !CVarGetInteger("gShowRanksOnAllTracks", false) == false) {
             func_8004A384(playerHUD[playerId].rankX + playerHUD[playerId].slideRankX,
                           playerHUD[playerId].rankY + playerHUD[playerId].slideRankY, 0U,
