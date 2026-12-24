@@ -2454,7 +2454,7 @@ void func_8004E800(s32 playerId) {
 }
 
 void func_8004E998(s32 playerId) {
-    if (playerHUD[playerId].hideRankingsBool != 0) {
+    if (playerHUD[playerId].bHideRank != 0) {
         FrameInterpolation_RecordOpenChild("Player place HUD2", playerId);
         if (playerHUD[playerId].lapCount != 3 && CVarGetInteger("gShowRanksOnAllTracks", false) == false) {
             func_8004A384(playerHUD[playerId].rankX + playerHUD[playerId].slideRankX,
